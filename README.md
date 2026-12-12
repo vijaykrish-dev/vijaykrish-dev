@@ -1,51 +1,43 @@
-<h1 align="center">Hi, I'm Vijay 👋</h1>
-
 <p align="center">
-  <a href="https://github.com/atmediadezigns-dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=FACC15&center=true&vCenter=true&width=560&lines=Product+designer+who+ships+code;Building+AI+tools+for+designers+%26+creators;Apps%2C+games+and+3D+on+the+web" alt="Typing intro" />
-  </a>
+  <img src="assets/banner.svg" alt="VIJAY — product designer who ships code" width="100%" />
 </p>
 
 <p align="center">
-  I design interfaces, then build them for real: AI products, mobile apps, games and 3D web experiences.
+  <img src="assets/neofetch.svg" alt="neofetch — Vijay: product designer building AI tools, apps and 3D web" width="100%" />
 </p>
 
----
-
-### 🛠 What I work with
+### `vijay@github:~$ ./skills.sh --list`
 
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Tech stack" />
+  <img src="assets/tech-stack.svg" alt="Figma, React, TypeScript, JavaScript, HTML, CSS, Tailwind, Node.js, Python, Flutter, Cloudflare, Blender, Unreal Engine, Git" />
 </p>
 
-### ✨ Selected work
+### `vijay@github:~$ ls ~/projects --shipped`
 
-**🤖 AI products**
-| Project | What it does |
+| `~/ai` | |
 |---|---|
 | **DesignGuard AI** | Reviews UI designs with a local vision model (Qwen2.5-VL) or Claude and flags design issues |
 | **Agent Room** | A workspace where teams of AI agents with set roles work through assignments together |
 | **ATMEDIA pipeline** | Turns a voiceover and script into a finished 3D-animated Short with synced captions |
 
-**🎨 Design**
-| Project | What it is |
+| `~/apps` | |
+|---|---|
+| **[RituCast](https://ritucast.netlify.app)** | A 3D-globe weather app that speaks forecasts in Tamil, Malayalam, Hindi and English |
+| **[LOG Spice Store](https://logspice.pages.dev)** | A native Expo app and website for a spice brand |
+| **SeatScope** | A 3D flight-seat preview before you book |
+| **Stance** | A free posable-mannequin app for artists |
+| **Kolam Logic Puzzle** | A puzzle game built on traditional kolam patterns |
+| **[PokéExplorer Race Lab](https://pokeexplorer-race-lab.pages.dev)** | A demo of race conditions in API-driven UIs |
+
+| `~/design` | |
 |---|---|
 | **Zoho Bookings redesign** | A phase-by-phase product redesign in Figma |
 | **Zoho Lens landing page** | A landing page redesigned from research to Figma |
 | **Zoho Projects 3D world** | Product navigation rebuilt as an explorable 3D scene |
-
-**📱 Apps & games**
-| Project | What it is |
-|---|---|
-| **[LOG Spice Store](https://logspice.pages.dev)** | A native Expo app and website for a spice brand |
-| **Kolam Logic Puzzle** | A puzzle game built on traditional kolam patterns |
-| **SeatScope** | A 3D flight-seat preview before you book |
 | **IRCTC 3D concept** | Vande Bharat coach seat selection in 3D |
-| **Stance** | A free posable-mannequin app for artists |
-| **[PokéExplorer Race Lab](https://pokeexplorer-race-lab.pages.dev)** | A demo of race conditions in API-driven UIs |
-
----
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=atmediadezigns-dev&color=7C5CFF&style=flat-square&label=Profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=atmediadezigns-dev&color=FACC15&style=flat-square&label=visitors" alt="Profile views" />
 </p>
+
+<p align="center"><code>vijay@github:~$ exit 0</code></p>
