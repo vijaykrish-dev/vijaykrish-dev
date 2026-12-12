@@ -22,10 +22,10 @@
 
 | `~/apps` | |
 |---|---|
-| **[RituCast](https://ritucast.netlify.app)** | A 3D-globe weather app that speaks forecasts in Tamil, Malayalam, Hindi and English |
-| **[LOG Spice Store](https://logspice.pages.dev)** | A native Expo app and website for a spice brand |
-| **SeatScope** | A 3D flight-seat preview before you book |
-| **Stance** | A free posable-mannequin app for artists |
+| **[RituCast](https://ritucast.netlify.app)** | A 3D-globe weather app that speaks forecasts in Tamil, Malayalam, Hindi and English · [`code`](https://github.com/atmediadezigns-dev/ritucast) |
+| **[LOG Spice Store](https://logspice.pages.dev)** | A native Expo app and website for a spice brand · [`code`](https://github.com/atmediadezigns-dev/log-spice-store) |
+| **[SeatScope](https://github.com/atmediadezigns-dev/seatscope)** | A 3D flight-seat preview before you book · [`code`](https://github.com/atmediadezigns-dev/seatscope) |
+| **[Stance](https://atmediadezigns-dev.github.io/stance/)** | A free posable-mannequin app for artists · [`code`](https://github.com/atmediadezigns-dev/stance) |
 | **Kolam Logic Puzzle** | A puzzle game built on traditional kolam patterns |
 | **[PokéExplorer Race Lab](https://pokeexplorer-race-lab.pages.dev)** | A demo of race conditions in API-driven UIs |
 
