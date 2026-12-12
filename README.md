@@ -23,7 +23,7 @@
 | `~/apps` | |
 |---|---|
 | **[RituCast](https://ritucast.netlify.app)** | A 3D-globe weather app that speaks forecasts in Tamil, Malayalam, Hindi and English · [`code`](https://github.com/vijaykrish-dev/ritucast) |
-| **[LOG Spice Store](https://logspice.pages.dev)** | A native Expo app and website for a spice brand · [`code`](https://github.com/vijaykrish-dev/log-spice-store) |
+| **[LOG Spice Store](https://logspice.pages.dev)** | A native Expo app and website for a spice brand |
 | **[SeatScope](https://github.com/vijaykrish-dev/seatscope)** | A 3D flight-seat preview before you book · [`code`](https://github.com/vijaykrish-dev/seatscope) |
 | **[Stance](https://vijaykrish-dev.github.io/stance/)** | A free posable-mannequin app for artists · [`code`](https://github.com/vijaykrish-dev/stance) |
 | **Kolam Logic Puzzle** | A puzzle game built on traditional kolam patterns |
