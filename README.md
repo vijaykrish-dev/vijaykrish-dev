@@ -1,61 +1,16 @@
-```text
-vijay@github:~$ figlet vijay
+<p align="center">
+  <img src="assets/banner.svg" alt="VIJAY — product designer who ships code" width="100%" />
+</p>
 
-   ██╗   ██╗██╗     ██╗ █████╗ ██╗   ██╗
-   ██║   ██║██║     ██║██╔══██╗╚██╗ ██╔╝
-   ██║   ██║██║     ██║███████║ ╚████╔╝
-   ╚██╗ ██╔╝██║██   ██║██╔══██║  ╚██╔╝
-    ╚████╔╝ ██║╚█████╔╝██║  ██║   ██║
-     ╚═══╝  ╚═╝ ╚════╝ ╚═╝  ╚═╝   ╚═╝
+<p align="center">
+  <img src="assets/neofetch.svg" alt="neofetch — Vijay: product designer building AI tools, apps and 3D web" width="100%" />
+</p>
 
-> product designer who ships code
-> building AI tools for designers & creators
-> apps, games and 3D on the web
-```
+### `vijay@github:~$ ./skills.sh --list`
 
-```text
-vijay@github:~$ neofetch
-
-              :----------------
-          - -----==--=-------=-=-
-        ------:.--:::::::::--=--+=-
-      -=----------:::--::::.::-:--=--
-    ------:::...:::-::.::::-:::::--===-
-    -=---::..-----::::------:--------==-
-    -----::-=#@@*====-:::::::::::-:::-+-
-    ----::-*@@%####**=-:::::::::..::::-+
-     ---:-*@#==++++++**=------::::::::--          vijay@github
-      ---=-+==-=+--====+--------::::.-=           ------------
-      :*--#%=+++*+**##*#=-=*++**-:::-=-           Role      Product designer · ships code
-       --*%*%+#@@@%#**+++=*+=+#*-::--             Focus     AI tools for designers & creators
-        -@====*%%*****++==++**+-.:--              Stack     React · Three.js · Expo · Python
-         *+===--#*+***+====++*-.:--               3D        Blender · Unreal Engine 5
-         -*===+**+++++====+++#=::-                Shipped   RituCast · SeatScope · Stance · LOG
-          #@*#**++========+++**===-               Building  DesignGuard AI · Agent Room
-        -=+==--------====+++++**+#%##+=-          Media     ATMΞDIA on YouTube
-       +======+==---=====+++++*+-+%#@#*%+         Uptime    always shipping
-      +@==*@@++-++=====+++*++==+--%#%@*+@=
-      +#@@@#%@%+-=+++=+++*++===--*@@@%%*@-        ███ ███ ███ ███ ███ ███ ███ ███
-      -=++*@@@@@@=-==++++++===-=@@@@%#**%-
-  ==**%*===*%%%%@@%*++===*=-=+#@@%#*++++#*==
-#@###****+%#*@@%#*#@@@%*=+=*@@@#++++++@##%@@@@
-**#*****%%@@+%@@@%%%@@@@@#%%#****###**@%*#####
-*+*@##*#@@#@%+@@%@@@%@%%%%##%%@%%%#%%#%@*#%##%
-**=#%#*#@%%@@#*@@*=@%%%###%%%#@++@#@%*%%%*#%#%
-**++@#*@@%%@@@*#@=-@%%@%%%%%%#@=-@%%###%%%*%%#
-#*++%#*@%%%@+@##@-:%@%%@%%%%%#@=:+@%%@=*#%**%*
-```
-
-```text
-vijay@github:~$ ./skills.sh --list
-
-design    Figma
-web       React · TypeScript · JavaScript · HTML · CSS · Tailwind
-backend   Node.js · Python · Cloudflare
-mobile    Flutter · Expo
-3d        Three.js · Blender · Unreal Engine
-tools     Git · VS Code
-```
+<p align="center">
+  <img src="assets/tech-stack.svg" alt="Figma, React, TypeScript, JavaScript, HTML, CSS, Tailwind, Node.js, Python, Flutter, Cloudflare, Blender, Unreal Engine, Git" />
+</p>
 
 ### `vijay@github:~$ ls ~/projects --shipped`
 
@@ -81,6 +36,8 @@ tools     Git · VS Code
 | **Zoho Projects 3D world** | Product navigation rebuilt as an explorable 3D scene |
 | **IRCTC 3D concept** | Vande Bharat coach seat selection in 3D |
 
-```text
-vijay@github:~$ exit 0
-```
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vijaykrish-dev&color=FACC15&style=flat-square&label=visitors" alt="Profile views" />
+</p>
+
+<p align="center"><code>vijay@github:~$ exit 0</code></p>
