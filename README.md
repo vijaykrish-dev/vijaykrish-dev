@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/atmediadezigns-dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=7C5CFF&center=true&vCenter=true&width=560&lines=Product+designer+who+ships+code;Building+AI+tools+for+designers+%26+creators;Apps%2C+games+and+3D+on+the+web" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=FACC15&center=true&vCenter=true&width=560&lines=Product+designer+who+ships+code;Building+AI+tools+for+designers+%26+creators;Apps%2C+games+and+3D+on+the+web" alt="Typing intro" />
   </a>
 </p>
 
