@@ -19,7 +19,7 @@
   <rect width="860" height="34" fill="#111113"/>
   <line x1="0" y1="34" x2="860" y2="34" stroke="#2A2618"/>
   <circle cx="20" cy="17" r="6" fill="#FF5F57"/><circle cx="40" cy="17" r="6" fill="#FEBC2E"/><circle cx="60" cy="17" r="6" fill="#28C840"/>
-  <text x="430.0" y="21.5" fill="#8B8B92" font-size="12" text-anchor="middle">vijay@github: ~ ‚Äî zsh</text>
+  <text x="430.0" y="21.5" fill="#8B8B92" font-size="12" text-anchor="middle">vijay@github: ~ &#8212; zsh</text>
   
   <style>@keyframes pop { from { opacity:0; transform: translateY(-6px); } to { opacity:1; transform:none; } }
   .cover { animation: reveal 2.2s 1.9s steps(33) both; }
